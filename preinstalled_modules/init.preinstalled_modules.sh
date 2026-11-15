@@ -35,6 +35,18 @@ if [ -f /product/app/SukiSU/lib/arm64/libadbroot.so ]; then
     chown 0:0 /data/adb/ksu/lib/libadbroot.so
 fi
 
+# Ensure execute permissions for SukiSU native libraries in /product
+if [ -d /product/app/SukiSU/lib/arm64 ]; then
+    mount -o remount,rw /product 2>/dev/null
+    chmod 0755 /product/app/SukiSU/lib/arm64/* 2>/dev/null
+    mount -o remount,ro /product 2>/dev/null
+fi
+if [ -d /system/product/app/SukiSU/lib/arm64 ]; then
+    mount -o remount,rw /system 2>/dev/null
+    chmod 0755 /system/product/app/SukiSU/lib/arm64/* 2>/dev/null
+    mount -o remount,ro /system 2>/dev/null
+fi
+
 # 1. Project Raco Module
 if [ ! -d /data/adb/modules/ProjectRaco ]; then
     log -t "$LOG_TAG" "Installing Project Raco module to /data/adb/modules/ProjectRaco..."
