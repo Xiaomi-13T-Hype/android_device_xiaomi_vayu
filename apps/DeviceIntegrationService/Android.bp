@@ -1,0 +1,21 @@
+android_app_import {
+    name: "DeviceIntegrationService",
+    apk: "DeviceIntegrationService.apk",
+    preprocessed: true,
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    privileged: true,
+    product_specific: true,
+    required: [
+        "privapp-permissions-deviceintegrationservice.xml",
+    ],
+}
+
+prebuilt_etc_xml {
+    name: "privapp-permissions-deviceintegrationservice.xml",
+    src: "privapp-permissions-deviceintegrationservice.xml",
+    sub_dir: "permissions",
+    product_specific: true,
+}
