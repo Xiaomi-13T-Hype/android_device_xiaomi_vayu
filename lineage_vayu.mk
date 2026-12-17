@@ -1,6 +1,6 @@
 # === Lunaris flags ===
 LUNARIS_BUILD_TYPE := Official
-WITH_GMS := true
+WITH_GMS ?= true
 TARGET_OPTIMIZED_DEXOPT := true
 TARGET_BOOT_ANIMATION_RES := 1080
 USE_REALITY_ENGINE := true

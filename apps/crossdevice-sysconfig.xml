@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+    <!-- Whitelist Microsoft CrossDevice components from Hidden API enforcement -->
+    <hidden-api-whitelisted-app package="com.microsoft.deviceintegrationservice" />
+    <hidden-api-whitelisted-app package="com.microsoft.appmanager" />
+    <hidden-api-whitelisted-app package="com.microsoftsdk.crossdeviceservicebroker" />
+</config>

@@ -5,5 +5,16 @@ android_app_import {
     dex_preopt: {
         enabled: false,
     },
+    privileged: true,
+    system_ext_specific: true,
+    required: [
+        "privapp-permissions-crossdeviceservicebroker.xml",
+    ],
+}
+
+prebuilt_etc_xml {
+    name: "privapp-permissions-crossdeviceservicebroker.xml",
+    src: "privapp-permissions-crossdeviceservicebroker.xml",
+    sub_dir: "permissions",
     system_ext_specific: true,
 }

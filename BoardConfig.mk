@@ -21,7 +21,7 @@ TARGET_KERNEL_CONFIG := vendor/xiaomi/vayu-perf_defconfig
 TARGET_KERNEL_CLANG_VERSION := neutron
 TARGET_KERNEL_ADDITIONAL_FLAGS := LLVM_IAS=1 DTC_EXT=$(shell pwd)/prebuilts/kernel-build-tools/linux-x86/bin/dtc DTC=$(shell pwd)/prebuilts/kernel-build-tools/linux-x86/bin/dtc KBUILD_BUILD_USER="Xiaomi-13T-Hype" KBUILD_BUILD_HOST="モトテーパー"
 TARGET_KERNEL_DTB := dtbs
-TARGET_DTB_LIST_WILDCARD := qcom/sm8150-xiaomi qcom/sm8150-v2-xiaomi qcom/sm8150p-xiaomi qcom/sm8150p-v2-xiaomi
+TARGET_DTB_LIST_WILDCARD := qcom/sm8150-v2-xiaomi qcom/sm8150-xiaomi qcom/sm8150p-v2-xiaomi qcom/sm8150p-xiaomi
 BOARD_PREBUILT_DTBOIMAGE := $(DEVICE_PATH)/prebuilt/dtbo.img
 BOARD_INCLUDE_RECOVERY_DTBO := false
 BOARD_KERNEL_SEPARATED_DTBO := false

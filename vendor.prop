@@ -15,7 +15,7 @@ debug.sf.frame_rate_multiple_threshold=120
 ro.surface_flinger.use_content_detection_for_refresh_rate=true
 ro.surface_flinger.set_display_power_timer_ms=1000
 ro.surface_flinger.set_idle_timer_ms=80
-ro.surface_flinger.set_touch_timer_ms=200
+ro.surface_flinger.set_touch_timer_ms=450
 vendor.display.enable_roundedcorner=1
 vendor.display.disable_excl_rect_partial_fb=1
 
@@ -29,3 +29,15 @@ ro.usb.uvc.enabled=true
 sys.usb.mtp.batchcancel=1
 vendor.usb.controller=a600000.dwc3
 
+
+# Radio / Telephony / VoLTE
+persist.dbg.volte_avail_ovr=1
+persist.dbg.vt_avail_ovr=1
+persist.dbg.wfc_avail_ovr=1
+persist.vendor.radio.volte_5g_carrier=1
+persist.vendor.radio.data_con_rprt=1
+persist.vendor.radio.relay_oprt_change=1
+persist.vendor.radio.no_wait_for_card=1
+
+# Disable prime shader cache to prevent Adreno driver deadlock
+service.sf.prime_shader_cache=0

@@ -2,11 +2,19 @@
 <permissions>
     <privapp-permissions package="com.microsoft.deviceintegrationservice">
         <permission name="deviceintegration.permission.MANAGE_CROSS_DEVICE"/>
+        <permission name="deviceintegration.permission.ACCESS_DEVICE_INTEGRATION"/>
         <permission name="android.permission.READ_PRIVILEGED_PHONE_STATE" />
         <permission name="android.permission.CAPTURE_AUDIO_OUTPUT" />
         <permission name="android.permission.MODIFY_AUDIO_ROUTING" />
         <permission name="android.permission.REAL_GET_TASKS" />
         <permission name="android.permission.TETHER_PRIVILEGED" />
         <permission name="android.permission.OVERRIDE_WIFI_CONFIG" />
+        <permission name="android.permission.QUERY_ALL_PACKAGES" />
+        <permission name="android.permission.MANAGE_USERS" />
+        <permission name="android.permission.INTERACT_ACROSS_USERS" />
+        <permission name="android.permission.MANAGE_MEDIA_PROJECTION" />
+        <permission name="android.permission.INTERNAL_SYSTEM_WINDOW" />
+        <permission name="android.permission.MONITOR_INPUT" />
+        <permission name="android.permission.READ_CLIPBOARD_IN_BACKGROUND" />
     </privapp-permissions>
 </permissions>

@@ -134,15 +134,6 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
 }
 
-cc_prebuilt_binary {
-    name: "android.hardware.camera.provider@2.4-service_64",
-    srcs: ["prebuilt/bin/hw/android.hardware.camera.provider@2.4-service_64"],
-    prefer: true,
-    relative_install_path: "hw",
-    proprietary: true,
-    compile_multilib: "64",
-    check_elf_files: false,
-}
 
 cc_prebuilt_library_shared {
     name: "android.hardware.camera.provider@2.4-impl",
