@@ -110,11 +110,10 @@ PRODUCT_COPY_FILES += \
 # SukiSU Nova Native Libraries & ksud daemon
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/apps/SukiSU/lib/arm64/libadbroot.so:$(TARGET_COPY_OUT_PRODUCT)/app/SukiSU/lib/arm64/libadbroot.so \
+    $(DEVICE_PATH)/apps/SukiSU/lib/arm64/libkernelsu.so:$(TARGET_COPY_OUT_PRODUCT)/app/SukiSU/lib/arm64/libkernelsu.so \
     $(DEVICE_PATH)/apps/SukiSU/lib/arm64/libkptools.so:$(TARGET_COPY_OUT_PRODUCT)/app/SukiSU/lib/arm64/libkptools.so \
-    $(DEVICE_PATH)/apps/SukiSU/lib/arm64/libqjzrqrjatag.so:$(TARGET_COPY_OUT_PRODUCT)/app/SukiSU/lib/arm64/libqjzrqrjatag.so \
-    $(DEVICE_PATH)/apps/SukiSU/lib/arm64/libflokmmzetq.so:$(TARGET_COPY_OUT_PRODUCT)/app/SukiSU/lib/arm64/libflokmmzetq.so \
-    $(DEVICE_PATH)/apps/SukiSU/lib/arm64/libflokmmzetq.so:$(TARGET_COPY_OUT_PRODUCT)/app/SukiSU/lib/arm64/libksud.so \
-    $(DEVICE_PATH)/apps/SukiSU/lib/arm64/libflokmmzetq.so:$(TARGET_COPY_OUT_PRODUCT)/bin/ksud
+    $(DEVICE_PATH)/apps/SukiSU/lib/arm64/libksud.so:$(TARGET_COPY_OUT_PRODUCT)/app/SukiSU/lib/arm64/libksud.so \
+    $(DEVICE_PATH)/apps/SukiSU/lib/arm64/libksud.so:$(TARGET_COPY_OUT_PRODUCT)/bin/ksud
 
 # Preinstalled KernelSU Modules (Project Raco, SUSFS & KSU Allowlist)
 PRODUCT_COPY_FILES += \
